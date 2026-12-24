@@ -1,18 +1,23 @@
 # SeshatCode
 
-**Open tools from our daily work** — small, local-first utilities that we use every day,
-cleaned up and shared back with the community.
+**The open catalog of apps and components we build and use every day** — small, local-first
+utilities that we clean up and share back with the community.
+
+`SeshatCode` is the one main directory: every app / component lives in **its own subdirectory**
+(`<component>/`) with its own README, code and tests. This root README is the index.
+We do not create a separate repository per tool.
 
 We stand on the shoulders of open-source projects; this repository is our way of giving
 something back: the bits and pieces we built ourselves and found useful enough to release.
 
-## Tools
+## Components
 
-| Tool | What it does | Status |
+| Component | What it does | Status |
 |---|---|---|
 | [`seshat-mem`](seshat-mem/) | Local FTS5 full-text search over your [OpenCode](https://opencode.ai) session history — Python stdlib only, zero LLM, $0 | ✅ v1.0.0 |
 
-More will appear here over time (agent-architecture notes, session-orchestration bits, CSS/SSR recipes).
+More components land here over time (agent-architecture audit, session-orchestration toolkit,
+CSS/SSR recipes) — always as subdirectories of this repository.
 
 ## Principles
 
